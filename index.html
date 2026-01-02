@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+        <header>
+            <h1>TechNova 2026 Registration</h1>
+        </header> 
+        <br><br>   
+        <main>
+        <figure>
+            <img src="https://oselive.com/wp-content/uploads/2024/08/Event-design-CANSEC-Live-Event-Optimal-Show-Experience-Ottawa.webp" alt="TechNova 2026 Logo" width="300" height="200">
+        </figure>
+        <p id="para">  TechNova 2026 is a technical event designed to bring together students and technology enthusiasts to explore innovation, creativity, and problem-solving. The event features engaging technical sessions, interactive activities, and opportunities to enhance practical skills. Participants are required to register by providing their personal and academic details. This information will be used solely for event coordination and communication.</p>
+        <br><br>
+        <section>
+            <form>
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" placeholder="Enter your username" required>
+                <br><br>
+                <!-- <label for="Password">Password</label> -->
+                <!-- <input type="password" id="Password" placeholder="enter your password" required><br><br> -->
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="name@example.com"><br><br>
+                <label for="date1">date of birth</label>
+                <input type="date" id="date1" name="date1" max="2008-01-01" min="1999-01-01"required><br><br >
+                <label for="phonenumber">Phone Number</label>
+                <input type="tel" id="phonenumber" pattern="[0-9]{10}" placeholder="enter a 10 digit number"
+                    required><br><br>
+                <label for="department">Choose your department</label>
+                <select name="department" id="department" required>
+                    <option value="disabled">select a department</option>
+                    <option value="cse">CSE</option>
+                    <option value="ece">ECE</option>
+                    <option value="eee">EEE</option>
+                    <option value="mechanical">MECH</option>
+                    <option value="civil">CIVIL</option>
+                    <option value="barch">ARCHITECTURE</option>
+
+                </select><br><br>
+                <label for="gender">Choose your gender</label><br>
+                <div class="radios">
+                <input type="radio" id="gender" name="gender" value="gender">
+                <label for="gender">Female</label>
+                </div>
+                <div class="radios">
+                <input type="radio" id="gender" name="gender" value="gender">
+                <label for="gender">Male</label><br><br>
+                </div>
+
+
+                
+                <label for="gender">Mark the days you can attend the event:</label><br>
+                <div class="radios">
+                <input type="checkbox" id="day1" name="day1" value="day1">
+                <label for="day1">Day1-12/01/2026</label>
+                </div>
+                <div class="radios">
+                <input type="checkbox" id="day2" name="day2" value="day2">
+                
+                <label for="day2">Day2-13/01/2026</label>
+                </div>
+                <div class="radios">
+                <input type="checkbox" id="day3" name="day3" value="day3">
+                <label for="day3">Day3-14/01/2026</label><br><br>
+                </div>
+               
+                <button  id="button1" type="submit">SUBMIT</button>
+            </form>
+        </section>
+        <hr>
+
+    </main>
+</body>
+</html>

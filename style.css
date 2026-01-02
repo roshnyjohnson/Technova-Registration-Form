@@ -1,0 +1,120 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box; 
+}
+
+body{
+    background-color: #e5e5e5;
+    font-family: "Montserrat", sans-serif;
+    display:flex;
+    justify-content:center;
+}
+
+/* MAIN CONTAINER FIX (VERY IMPORTANT) */
+main{
+    width: 80%;
+    max-width: 900px;
+    background-color: #eaeaea;
+    padding: 30px;
+}
+
+/* DESCRIPTION PARAGRAPH */
+#para{
+    font-size: 12px;
+    text-align: left;
+    color:#444;
+    margin-bottom: 20px;
+}
+
+/* HEADING */
+header h1{
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 50px;
+    color: #333333;
+    margin-bottom: 20px;
+    text-align:left;
+}
+
+/* IMAGE FIX */
+figure{
+    float: right;                 /* keep your float */
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+figure img{
+    border-radius: 12px;
+    max-width: 300px;
+    height: auto;
+}
+
+/* VERY IMPORTANT FIX */
+/* This forces the form to start BELOW the image */
+section{
+    clear: both;
+}
+
+/* FORM LABELS */
+label{
+    font-size:14px;
+    color:#333;
+    font-family: "Open Sans", sans-serif;
+    font-weight: bold;
+}
+
+/* FORM STRUCTURE */
+form label{
+    display:block;
+    margin-top:6px; 
+}
+
+form input,
+form select{
+    width:100%;
+    padding:8px;
+    margin-top:6px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* BUTTON */
+#button1{
+    padding: 20px 40px;
+    background-color: red;
+    color:white;
+    border-radius:25px;
+    margin-top:25px;
+    cursor:pointer;
+    border: none;
+}
+.radios{
+    display:flex;
+    gap:15px;
+}
+
+#button1:hover{
+    background-color: darkred;
+}
+/* Fix radio & checkbox alignment */
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+/* Keep label text aligned properly */
+label {
+    display: flex;
+    /* align-items:center; */
+    gap: 8px;
+    /* margin-top:10px; */
+}
+input[type="radio"]:focus,
+input[type="checkbox"]:focus ,input[type="text"]:focus,
+input[type="email"]:focus,
+select:focus, textarea:focus ,input[type="date"]:focus,input[type="tel"]:focus  {
+    background-color: #f0f8ff;
+}
